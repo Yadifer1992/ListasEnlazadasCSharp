@@ -1,0 +1,14 @@
+C:\Users\USUARIO\Desktop\SEMANA 6\ListasEnlazadas\bin\Debug\net8.0\ListasEnlazadas.exe
+C:\Users\USUARIO\Desktop\SEMANA 6\ListasEnlazadas\bin\Debug\net8.0\ListasEnlazadas.deps.json
+C:\Users\USUARIO\Desktop\SEMANA 6\ListasEnlazadas\bin\Debug\net8.0\ListasEnlazadas.runtimeconfig.json
+C:\Users\USUARIO\Desktop\SEMANA 6\ListasEnlazadas\bin\Debug\net8.0\ListasEnlazadas.dll
+C:\Users\USUARIO\Desktop\SEMANA 6\ListasEnlazadas\bin\Debug\net8.0\ListasEnlazadas.pdb
+C:\Users\USUARIO\Desktop\SEMANA 6\ListasEnlazadas\obj\Debug\net8.0\ListasEnlazadas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\Desktop\SEMANA 6\ListasEnlazadas\obj\Debug\net8.0\ListasEnlazadas.AssemblyInfoInputs.cache
+C:\Users\USUARIO\Desktop\SEMANA 6\ListasEnlazadas\obj\Debug\net8.0\ListasEnlazadas.AssemblyInfo.cs
+C:\Users\USUARIO\Desktop\SEMANA 6\ListasEnlazadas\obj\Debug\net8.0\ListasEnlazadas.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Desktop\SEMANA 6\ListasEnlazadas\obj\Debug\net8.0\ListasEnlazadas.dll
+C:\Users\USUARIO\Desktop\SEMANA 6\ListasEnlazadas\obj\Debug\net8.0\refint\ListasEnlazadas.dll
+C:\Users\USUARIO\Desktop\SEMANA 6\ListasEnlazadas\obj\Debug\net8.0\ListasEnlazadas.pdb
+C:\Users\USUARIO\Desktop\SEMANA 6\ListasEnlazadas\obj\Debug\net8.0\ListasEnlazadas.genruntimeconfig.cache
+C:\Users\USUARIO\Desktop\SEMANA 6\ListasEnlazadas\obj\Debug\net8.0\ref\ListasEnlazadas.dll
